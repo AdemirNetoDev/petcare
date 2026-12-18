@@ -1,0 +1,40 @@
+.root {
+	-fx-background-color: #EBEAE5;
+}
+
+.button {
+	 -fx-background-color: 	#2E3750;
+	 -fx-text-fill: white;
+	 -fx-font-wheight: bold;
+	 -fx-font-size: 15px;
+}
+
+.button:hover {
+	 -fx-background-color: 	#596582;
+	 -fx-font-wheight: bold;
+}
+
+.button:pressed {
+    -fx-background-color: #8ecdd5;
+}
+
+.button:focused {
+    -fx-border-color: #8ecdd5;
+    -fx-border-width: 2px;
+}
+
+.label {
+	-fx-text-fill: #2E3750;
+	-fx-font-wheigth: bold;
+	-fx-font-size: 20px;
+}
+
+
+.chart {
+    -fx-pref-width: 400px;
+    -fx-pref-height: 400px;
+}
+
+
+
+
